@@ -1,3 +1,8 @@
-﻿name: meta-poc-003
-version: 0.1
-deps: []
+﻿required_when:
+forbidden_when:
+requires:
+  - B >= 3.0
+  - E >= 1.5
+conflicts:
+provides:
+replaces:
