@@ -1,8 +1,6 @@
-﻿required_when:
+required_when:
 forbidden_when:
 requires:
-  - B >= 3.0
-  - E >= 1.5
 conflicts:
 provides:
 replaces:
